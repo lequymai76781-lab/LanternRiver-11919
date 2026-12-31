@@ -1,0 +1,25 @@
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:29:47] "GET / HTTP/1.1" 200 -
+
+Running 1 test using 1 worker
+
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:29:48] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:29:48] "GET /src/main.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:29:48] "GET /style.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:29:48] "GET /src/particles.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:29:48] "GET /src/render.js HTTP/1.1" 200 -
+Chromium 143.0.7499.0
+preset 0 initial 360 SVG nodes 585
+preset 1 initial 540 SVG nodes 585
+preset 2 initial 720 SVG nodes 585
+{ ms: 5007, steps: 299, fps: 48.93149590573198 }
+speed 0.5 30.267753201396975
+speed 2 122.25226284236344
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:30:00] "GET / HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:30:00] "GET /style.css HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:30:00] "GET /src/main.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:30:00] "GET /src/particles.js HTTP/1.1" 200 -
+[WebServer] 127.0.0.1 - - [30/Dec/2026 19:30:00] "GET /src/render.js HTTP/1.1" 200 -
+pointer steps 30 30
+  ✓  1 tests/browser.spec.mjs:3:1 › offline interaction, clocks, SVG and presets (12.2s)
+
+  1 passed (13.8s)

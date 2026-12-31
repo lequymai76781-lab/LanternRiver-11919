@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>河灯夜游 · 上元灯会</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<header><div><span class="seal">上元</span><h1>河灯夜游</h1><small> LANTERN RIVER </small></div><nav aria-label="场景"><button>河灯初上</button><button>风起灯河</button><button>烟火大会</button></nav></header>
+<main><section><svg viewBox="0 0 1000 650" aria-label="拖动鼠标搅动河灯粒子" role="img"></svg>
+<footer><div><b id="live">●</b> 粒子 <output id="count"></output>　步数 <output id="steps"></output></div><div id="legend"></div></footer>
+<p>在画面中按住拖动，聚拢光点。按住 Shift 拖动，推开光点。</p></section>
+<aside><h2>风场与光点 <small>CONTROLS</small></h2>
+<div id="controls"></div>
+<label>随机种子 <input id="seed" type="number" min="0" max="999999" value="2908"></label>
+<div class="line">倍速 <div id="speeds"><button>0.5×</button><button>1×</button><button>2×</button></div></div>
+<div class="actions"><button id="pause">Ⅱ　暂停</button><button id="reset">↺　重置</button></div>
+</aside></main><script type="module" src="src/main.js"></script></html>

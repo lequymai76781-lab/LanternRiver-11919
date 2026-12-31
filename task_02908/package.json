@@ -1,0 +1,1 @@
+{"name":"lantern-river-02908","private":true,"type":"module","scripts":{"test":"node --test tests/particles.test.mjs","browser":"playwright test"},"devDependencies":{"playwright":"1.57.0"}}

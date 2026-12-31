@@ -1,0 +1,27 @@
+{
+  "night": "#08122c",
+  "water": "#142542",
+  "particleColors": [
+    [
+      "#ffd276",
+      "#ff9842",
+      "#fff7cd",
+      "#ff643c",
+      "#ffe5a1"
+    ],
+    [
+      "#6af8ed",
+      "#a2dbff",
+      "#e0fffa",
+      "#74abff",
+      "#ffcb80"
+    ],
+    [
+      "#ff6189",
+      "#ffc655",
+      "#c4a3ff",
+      "#7bfff1",
+      "#fff6dc"
+    ]
+  ]
+}

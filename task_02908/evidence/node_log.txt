@@ -1,0 +1,28 @@
+mode 0 seed 2908 step 600 22235d6452f4400d16f93849a4ab44295540b989df4b8d4bd5ddb6236849b29b
+mode 0 seed 2908 step 600 22235d6452f4400d16f93849a4ab44295540b989df4b8d4bd5ddb6236849b29b
+mode 0 seed 99 step 600 52fbbb2dc6cb474ae55c3c52a1a292d96740ff72940a964f59c294dbd4b99a7e
+mode 1 seed 2908 step 600 2dc771914ceeb4da58dacce8c4e8f822b17d53c95e22728376a97122c297f955
+mode 1 seed 2908 step 600 2dc771914ceeb4da58dacce8c4e8f822b17d53c95e22728376a97122c297f955
+mode 1 seed 99 step 600 66970b5056ba535d77b5f491304bdb8d46fdbff21f7cc248dabcbd8cb19cfc59
+mode 2 seed 2908 step 600 5533a2a26529aba6d725b8a9030cbcf7cce6eeefbd00a136308ad0768490c253
+mode 2 seed 2908 step 600 5533a2a26529aba6d725b8a9030cbcf7cce6eeefbd00a136308ad0768490c253
+mode 2 seed 99 step 600 10e93a5c8a16db5628a5bac892b3c46254c4c92ce45d4143610a653128c7cffc
+✔ initial 360 (3.985293ms)
+✔ seed replay 0 (130.141843ms)
+✔ initial 540 (0.756479ms)
+✔ seed replay 1 (119.876389ms)
+✔ initial 720 (1.829116ms)
+✔ seed replay 2 (112.558716ms)
+✔ lifespan (2.266875ms)
+✔ recycle oldest (62.009881ms)
+✔ vortex (3.568936ms)
+✔ wind and lift (0.912014ms)
+✔ clock (14.878373ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 576.86389
